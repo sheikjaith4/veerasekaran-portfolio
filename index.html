@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veerasekaran R | Data Analyst &amp; AI Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of Veerasekaran R — Final-year B.Tech AI & Data Science student and aspiring Data Analyst skilled in Python, SQL, Excel, Tableau, and Machine Learning."
+    />
+    <meta
+      name="keywords"
+      content="Veerasekaran R, Data Analyst, AI & Data Science, Python, SQL, MySQL, Tableau, Pandas, Scikit-learn, Portfolio, PRIST University"
+    />
+    <meta name="author" content="Veerasekaran R" />
+    <meta name="theme-color" content="#191625" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Veerasekaran R | Data Analyst &amp; AI Enthusiast" />
+    <meta
+      property="og:description"
+      content="Transforming raw data into meaningful insights using Python, SQL, Excel, and Tableau."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Veerasekaran R | Data Analyst &amp; AI Enthusiast" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Veerasekaran R — Data Analyst | AI & Data Science Enthusiast."
+    />
+
+    <!-- Custom Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('veera-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.classList.add('light');
+          } else {
+            document.documentElement.classList.add('dark');
+            document.documentElement.classList.remove('light');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#7655F5] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
